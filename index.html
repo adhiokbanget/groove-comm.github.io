@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GROOVE Community Members</title>
+    <header style="display: flex; align-items: center; padding: 20px;">
+    
+    <!-- Judul Besar -->
+    <h1 style="font-size: 90px; margin: 0; font-family: fantasy, sans-serif; color: azure;">
+        GROOVE MEMBER
+    </h1>
+    <img src="GROOVE.png" alt="Groove Logo" class="logo-img">
+</header>
+    <style>
+       
+        /* Gaya Dasar */
+        body {
+            background-color: #000;
+            background-image: url('background.png'); height: 100vh; background-size: cover;">
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            position: relative;
+            width: 90%;
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Slider Wrapper */
+        .slider-wrapper {
+            overflow: hidden;
+            width: 100%;
+            padding: 20px 0;
+        }
+
+        .member-list {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            gap: 20px;
+        }
+
+        /* Kartu Member */
+        .member-card {
+            min-width: calc(33.333% - 14px); /* Menampilkan 3 kartu */
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .image-box {
+            border: 3px solid #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            aspect-ratio: 1/1;
+            margin-bottom: 15px;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .name-tag {
+            background: #fff;
+            color: #1a4d2e;
+            padding: 10px;
+            border-radius: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .badge {
+            background: #fff;
+            color: #000;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .verified {
+            background: #fff;
+            width: 30px;
+            height: 30px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #4da6ff;
+        }
+
+        /* Tombol Navigasi */
+        .arrow {
+            position: absolute;
+            top: 40%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 50px;
+            cursor: pointer;
+            z-index: 10;
+            transition: color 0.3s;
+        }
+
+        .arrow:hover { color: #ffd700; }
+        .prev { left: -60px; }
+        .next { right: -60px; }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+            
+<div class="container">
+    <button class="arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+
+    <div class="slider-wrapper">
+        <div class="member-list" id="memberList">
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Urai Zordha.jpg" alt="Zordha"></div>
+                <div class="name-tag">Zordha</div>
+                <div class="info-row">
+                    <div class="badge">Owner</div>
+                    <div class="badge">Bunbun-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Paradita Anjar.jpg" alt="Anjar"></div>
+                <div class="name-tag">Anjar</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">Kittisaurus</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Widy Yumika.jpeg" alt="Widy"></div>
+                <div class="name-tag">Widy</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">awLilac-sF</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Mardiana.jpeg" alt="Luna"></div>
+                <div class="name-tag">Luna</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">w3LunaX5-sF</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/arik.jpeg" alt="Arik"></div>
+                <div class="name-tag">Arik</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">awRiick-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Bona.jpg" alt="Bona"></div>
+                <div class="name-tag">Bona</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">awBonnxG1s-X5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Momon.jpg" alt="Momon"></div>
+                <div class="name-tag">Momon</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">-Machiatos</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Otoy.jpeg" alt="Otoy"></div>
+                <div class="name-tag">Otoy</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">Chavo-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Riyanto.jpg" alt="Yanto"></div>
+                <div class="name-tag">Yanto</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">awChavu-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/harry.jpeg" alt="Harry Ai"></div>
+                <div class="name-tag">Harry Ai</div>
+                <div class="info-row">
+                    <div class="badge">Staff</div>
+                    <div class="badge">w3Madeon-1z</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Alam.jpg" alt="Alam"></div>
+                <div class="name-tag">Alam</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">-sadar</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/alex.jpg" alt="Alex"></div>
+                <div class="name-tag">Alex</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">EYL-Lexuss-GM</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Bella.jpeg" alt="Bella"></div>
+                <div class="name-tag">Bella</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">LEOSA</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Binu.jpg" alt="Binu"></div>
+                <div class="name-tag">Binu</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">FixierBinu</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Cia.webp" alt="Cia"></div>
+                <div class="name-tag">Cia</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">Zecia</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Deco.jpg" alt="Deco"></div>
+                <div class="name-tag">Deco</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">Chavii-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Falvi.jpeg" alt="Falvi"></div>
+                <div class="name-tag">Falvi</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">-Falvi-</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Ghofur.jpg" alt="Ghofur"></div>
+                <div class="name-tag">Ghofur</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">laur-GT</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Hasbi.jpg" alt="Hasbi"></div>
+                <div class="name-tag">Hasbi</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">G1s-Furai</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/ilham.jpg" alt="Ilham"></div>
+                <div class="name-tag">Ilham</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">Frank-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Jarot.jpeg" alt="Jarot"></div>
+                <div class="name-tag">Jarot</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">-Grunge</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/vito.jpg" alt="Vito"></div>
+                <div class="name-tag">Vito</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">Chava-G1s</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Yudha.jpeg" alt="Yudha"></div>
+                <div class="name-tag">Yudha</div>
+                <div class="info-row">
+                    <div class="badge">CLUB</div>
+                    <div class="badge">Yoeboo</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Arif.jpeg" alt="Arif"></div>
+                <div class="name-tag">Arif</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">LsyawRipjiX5-</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Avel.jpeg" alt="Avel"></div>
+                <div class="name-tag">Avel</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">vS-Zwans4F</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Aviv.jpg" alt="Aviv"></div>
+                <div class="name-tag">Aviv</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">DUXE--X5 </div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Axel.jpg" alt="Axel"></div>
+                <div class="name-tag">Axel</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">Vaelxcyz-</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Dewi.jpeg" alt="Dewi"></div>
+                <div class="name-tag">Dewi</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">FS-AzuraaX5 / FS-CanzuuX5 / FS-ViperX5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Ell.jpg" alt="Ell"></div>
+                <div class="name-tag">Ell</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">nrLXyZELL-X5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Gani.jpg" alt="Gani"></div>
+                <div class="name-tag">Gani</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">Qv-JiwooPz-sL</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Maulana.jpg" alt="Maulana"></div>
+                <div class="name-tag">Maulana</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">z1PyroSS-X5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/misa.jpg" alt="Misa"></div>
+                <div class="name-tag">Misa</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">REN-feniX5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/mora.jpg" alt="Mora"></div>
+                <div class="name-tag">Mora</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">crtbible-Qv</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Ochi.jpeg" alt="Ochi"></div>
+                <div class="name-tag">Ochi</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">QueenchiKH-X5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Rayhan.jpeg" alt="Rayhan"></div>
+                <div class="name-tag">Rayhan</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">40z-awHanskyX5</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Salman.jpg" alt="Salman"></div>
+                <div class="name-tag">Salman</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">mxnzTD</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Tepp.jpg" alt="Tepp"></div>
+                <div class="name-tag">Tepp</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">Qv-Meine</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/ubei.webp" alt="Ubae"></div>
+                <div class="name-tag">Ubae</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">1Lubae</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Yovita.jpg" alt="Yovita"></div>
+                <div class="name-tag">Yovita</div>
+                <div class="info-row">
+                    <div class="badge">PLAT</div>
+                    <div class="badge">Poyyyyy</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+            <div class="member-card">
+                <div class="image-box"><img src="foto member/Rama.jpeg" alt="Rama"></div>
+                <div class="name-tag">Rama</div>
+                <div class="info-row">
+                    <div class="badge">COMM</div>
+                    <div class="badge">ExitG1s-EYL</div>
+                    <div class="verified">✔</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="arrow next" onclick="moveSlide(1)">&#10095;</button>
+</div>
+
+<div style="display: flex; justify-content: center; align-items: center; height: 100px; color: azure;">
+  <p>&copy; 2025 GROOVE Community. All rights reserved.</p>
+</div>
+
+<script>
+    let currentIdx = 0;
+    const list = document.getElementById('memberList');
+    const cards = document.querySelectorAll('.member-card');
+    const totalCards = cards.length;
+    const displayCount = 3; // Jumlah kartu yang tampil sekaligus
+
+    function moveSlide(direction) {
+        // Hitung batas maksimal geser agar tidak kosong di akhir
+        const maxIdx = totalCards - displayCount;
+        
+        currentIdx += direction;
+
+        if (currentIdx < 0) currentIdx = maxIdx;
+        if (currentIdx > maxIdx) currentIdx = 0;
+
+        const percentage = currentIdx * (100 / displayCount);
+        list.style.transform = `translateX(-${percentage}%)`;
+    }
+</script>
+
+</body>
+</html>
